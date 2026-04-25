@@ -32,7 +32,7 @@ const HEADER_HTML = `
         <li><a href="consulting.html" data-route="consulting">Consulting</a></li>
         <li><a href="coaching.html" data-route="coaching">Coaching</a></li>
         <li><a href="a-propos.html" data-route="apropos">À propos</a></li>
-        <li><a href="contact.html" class="btn btn-primary" style="padding:0.7rem 1.4rem;font-size:0.78rem;">Contact</a></li>
+        <li><a href="contact.html" class="btn btn-gold" style="padding:0.7rem 1.4rem;font-size:0.78rem;">Contact</a></li>
       </ul>
     </nav>
   </div>
