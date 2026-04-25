@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gérer son management de projet : méthodes PMI et AGILE | S&B Pro Consult</title>
+  <meta name="description" content="Comment structurer un projet, choisir entre PMI et AGILE, éviter les erreurs classiques et piloter avec clarté. Guide complet en management de projet par Sarah Cousin." />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://sbproconsult.vercel.app/blog-management-de-projet.html" />
+  <meta property="og:title" content="Gérer son management de projet : méthodes PMI et AGILE" />
+  <meta property="og:description" content="Comment structurer un projet, choisir entre PMI et AGILE, éviter les erreurs classiques et piloter avec clarté." />
+  <meta property="og:url" content="https://sbproconsult.vercel.app/blog-management-de-projet.html" />
+  <meta property="og:type" content="article" />
+  <meta property="og:locale" content="fr_FR" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BlogPosting",
+    "headline": "Gérer son management de projet efficacement : méthodes PMI et AGILE",
+    "description": "Comment structurer un projet, choisir entre PMI et AGILE, éviter les erreurs classiques et piloter avec clarté.",
+    "author": { "@type": "Person", "name": "Sarah Cousin" },
+    "publisher": { "@type": "Organization", "name": "S&B Pro Consult" },
+    "datePublished": "2026-04-25",
+    "url": "https://sbproconsult.vercel.app/blog-management-de-projet.html",
+    "keywords": ["management de projet", "PMI", "AGILE", "SCRUM", "gestion de projet", "chef de projet", "formation management"]
+  }
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT,WONK@0,9..144,300..600,0..100,0..1;1,9..144,300..600,0..100,0..1&family=Bricolage+Grotesque:opsz,wght@12..96,300..700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles/main.css" />
+  <style>
+    .article-body { max-width: 72ch; margin: 0 auto; }
+    .article-body h2 { font-family: var(--serif); font-size: clamp(1.5rem, 3vw, 2.25rem); margin: 3rem 0 1rem; line-height: 1.2; }
+    .article-body h3 { font-family: var(--serif); font-size: 1.4rem; margin: 2rem 0 0.75rem; }
+    .article-body p { font-size: 1.05rem; line-height: 1.75; margin-bottom: 1.25rem; color: var(--gray-1); }
+    .article-body ul { margin: 0 0 1.5rem 1.25rem; display: grid; gap: 0.5rem; }
+    .article-body ul li { font-size: 1.05rem; line-height: 1.65; color: var(--gray-1); }
+    .article-body strong { color: var(--ink); }
+    .article-highlight { background: var(--bone); border-left: 3px solid var(--gold); padding: 1.5rem 2rem; border-radius: 0 0.75rem 0.75rem 0; margin: 2rem 0; }
+    .article-highlight p { margin: 0; font-style: italic; }
+    .compare-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; margin: 2rem 0; }
+    .compare-card { border-radius: 1rem; padding: 1.75rem; }
+    .compare-card h3 { margin: 0 0 1rem; font-size: 1.2rem; }
+    .compare-card ul { margin: 0; padding-left: 1rem; }
+    .compare-card ul li { font-size: 0.9rem; line-height: 1.55; color: inherit; opacity: 0.85; }
+    @media (max-width: 640px) { .compare-grid { grid-template-columns: 1fr; } }
+  </style>
+</head>
+<body data-route="blog">
+  <div id="header-slot"></div>
+
+  <main>
+    <!-- HERO -->
+    <section class="page-head">
+      <div class="wrap">
+        <div class="crumb"><a href="index.html">Accueil</a><span>/</span><a href="blog.html">Blog</a><span>/</span><span>Management de projet</span></div>
+        <span class="tag-mono" style="color:var(--gold-bright);">— Management · PMI · AGILE · SCRUM</span>
+        <h1 style="margin-top:1.5rem;">Gérer son management<br/>de projet <em>efficacement</em> :<br/>PMI vs AGILE.</h1>
+        <p class="lead">Comment structurer un projet, choisir la bonne méthode et piloter avec clarté — sans PowerPoint qui dort dans un tiroir.</p>
+        <div style="margin-top:1.5rem;display:flex;gap:1rem;align-items:center;flex-wrap:wrap;">
+          <span class="tag-mono" style="color:rgba(255,255,255,0.6);">Par Sarah Cousin</span>
+          <span class="tag-mono" style="color:rgba(255,255,255,0.4);">·</span>
+          <span class="tag-mono" style="color:rgba(255,255,255,0.6);">Avril 2026</span>
+          <span class="tag-mono" style="color:rgba(255,255,255,0.4);">·</span>
+          <span class="tag-mono" style="color:rgba(255,255,255,0.6);">9 min de lecture</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ARTICLE BODY -->
+    <section>
+      <div class="wrap">
+        <div class="article-body reveal">
+
+          <p>Le management de projet est l'une des compétences les plus demandées en entreprise — et l'une des plus mal pratiquées. En six ans comme ingénieure en management de projet dans l'industrie et le commerce, j'ai vu des projets couler à cause d'un manque de méthode, et d'autres réussir grâce à une rigueur de pilotage exemplaire. La différence est souvent moins une question de budget que de cadre.</p>
+
+          <p>Dans cet article, je vous explique comment choisir entre PMI et AGILE, comment structurer un projet de A à Z, et les erreurs qui font échouer 70% des projets en entreprise.</p>
+
+          <div class="article-highlight">
+            <p>« Un projet sans méthode, c'est une voiture sans GPS : vous avancez, mais personne ne sait vraiment où vous allez, ni quand vous arriverez. »</p>
+          </div>
+
+          <h2>PMI vs AGILE : le débat mal posé</h2>
+
+          <p>La question que je reçois le plus souvent en formation : <strong>"Doit-on choisir PMI ou AGILE ?"</strong> La réponse honnête : cela dépend de la nature de votre projet, et les deux ne s'excluent pas.</p>
+
+          <div class="compare-grid">
+            <div class="compare-card" style="background:var(--ink);color:var(--milk);">
+              <h3 style="color:var(--milk);">Méthode PMI</h3>
+              <ul>
+                <li>Périmètre bien défini dès le départ</li>
+                <li>Jalons clairs, livrables prédéfinis</li>
+                <li>Fort besoin de documentation</li>
+                <li>Idéal : industrie, BTP, infra, réglementation</li>
+                <li>Temps long (mois, années)</li>
+              </ul>
+            </div>
+            <div class="compare-card" style="background:var(--gold);">
+              <h3 style="color:var(--ink);">Méthodes AGILE (Scrum, Kanban)</h3>
+              <ul style="color:var(--ink);">
+                <li>Périmètre évolutif, itérations courtes</li>
+                <li>Feedback client intégré en continu</li>
+                <li>Documentation allégée, adaptation rapide</li>
+                <li>Idéal : digital, produit, innovation, startup</li>
+                <li>Sprints de 1 à 4 semaines</li>
+              </ul>
+            </div>
+          </div>
+
+          <p>En pratique, la plupart des PME utilisent un <strong>hybride</strong> : un cadrage structuré à la PMI (charte de projet, plan, jalons) avec une exécution AGILE (sprints, rétrospectives, ajustements continus). C'est souvent la combinaison la plus efficace pour des projets de 3 à 18 mois.</p>
+
+          <h2>Les 5 phases d'un projet bien géré</h2>
+
+          <h3>Phase 1 — Initialisation</h3>
+          <p>La charte de projet est le document fondateur. Elle définit en une page : l'objectif, le périmètre, les parties prenantes, les contraintes et le budget indicatif. Pas de projet sans charte validée — même courte, même imparfaite.</p>
+
+          <h3>Phase 2 — Planification</h3>
+          <p>WBS (Work Breakdown Structure), diagramme de Gantt, plan de communication, registre des risques. La planification n'est pas une bureaucratie — c'est l'outil qui permet à toute l'équipe de parler le même langage. Elle doit être vivante, pas figée.</p>
+
+          <h3>Phase 3 — Exécution</h3>
+          <p>C'est là que la plupart des projets déraillent. Non pas parce que les plans étaient mauvais, mais parce que personne ne pilote vraiment. L'exécution demande des points réguliers, des décisions rapides et une gestion proactive des imprévus.</p>
+
+          <h3>Phase 4 — Contrôle &amp; pilotage</h3>
+          <p>KPI de projet, avancement vs plan, gestion des écarts. Un bon tableau de bord de projet tient sur une page et répond à trois questions : où en sommes-nous, qu'est-ce qui bloque, que fait-on maintenant ?</p>
+
+          <h3>Phase 5 — Clôture</h3>
+          <p>La phase la plus négligée. Retour d'expérience, capitalisation des bonnes pratiques, clôture administrative et contractuelle. Un projet qui se clôture bien génère de la valeur pour les projets suivants.</p>
+
+          <h2>Les 7 erreurs qui font échouer les projets</h2>
+
+          <ul>
+            <li><strong>Démarrer sans objectif SMART.</strong> "Améliorer la satisfaction client" n'est pas un objectif de projet. "Réduire le délai de traitement des réclamations de 5 à 2 jours d'ici le 30 juin" l'est.</li>
+            <li><strong>Sous-estimer les parties prenantes.</strong> Un projet technique réussi mais non adopté par les utilisateurs est un échec. La conduite du changement commence dès la phase de planification.</li>
+            <li><strong>Confondre chef de projet et expert métier.</strong> Le chef de projet pilote — il n'a pas besoin d'être le meilleur technicien. Son rôle est de coordonner, arbitrer et communiquer.</li>
+            <li><strong>Ignorer les risques jusqu'à ce qu'ils arrivent.</strong> Un registre des risques mis à jour toutes les 2 semaines vaut mieux que 10 réunions de crise.</li>
+            <li><strong>Communiquer trop peu.</strong> Les parties prenantes qui ne reçoivent pas d'information en inventent. Un point hebdomadaire de 15 minutes évite 90% des malentendus.</li>
+            <li><strong>Refuser de recadrer le périmètre.</strong> Le scope creep (dérive du périmètre) est la cause n°1 de dépassement budgétaire. Toute demande de modification doit passer par un processus de validation.</li>
+            <li><strong>Ne pas faire de rétrospective.</strong> Un projet qui finit sans bilan est une occasion d'apprentissage perdue pour toujours.</li>
+          </ul>
+
+          <h2>Comment monter en compétences en management de projet ?</h2>
+
+          <p>Plusieurs voies selon votre situation :</p>
+
+          <ul>
+            <li><strong>La certification PMP (Project Management Professional)</strong> du PMI est la référence internationale. Elle demande de l'expérience terrain et une préparation sérieuse, mais ouvre des portes significatives.</li>
+            <li><strong>La certification PSM (Professional Scrum Master)</strong> de Scrum.org est plus accessible et très valorisée dans les environnements digitaux et tech.</li>
+            <li><strong>La formation interne sur-mesure</strong> reste la plus efficace pour des équipes entières. Elle ancre les pratiques dans votre contexte réel et génère un langage commun au sein de la structure.</li>
+          </ul>
+
+          <div class="article-highlight">
+            <p>« La méthode ne fait pas tout. Un chef de projet qui sait écouter, arbitrer et maintenir la cohésion de son équipe vaut mieux qu'un expert PMI qui ne sait pas communiquer. »</p>
+          </div>
+
+          <h2>Management de projet en PME : spécificités et conseils</h2>
+
+          <p>En PME, le chef de projet porte souvent plusieurs casquettes. Pas de PMO, pas d'équipe dédiée — et pourtant les projets se multiplient. Quelques adaptations indispensables :</p>
+
+          <ul>
+            <li>Simplifier les livrables : une page de charte, un tableau Kanban partagé, un compte-rendu hebdomadaire court.</li>
+            <li>Identifier un sponsor clair (souvent le dirigeant) qui arbitre les conflits de ressources.</li>
+            <li>Limiter le nombre de projets actifs simultanément — le multi-projet tue la productivité.</li>
+            <li>Utiliser des outils accessibles : Notion, Trello, ou même un tableau physique bien tenu valent mieux qu'un MS Project sous-utilisé.</li>
+          </ul>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section>
+      <div class="wrap">
+        <div class="cta-mega reveal">
+          <span class="tag-mono" style="color:var(--gold-bright);">— Pré-audit · 1h offerte</span>
+          <h2 style="margin-top:1rem;">Former vos équipes au<br/><em>management de projet</em> ?</h2>
+          <p class="lead">PMI, AGILE ou hybride — je m'adapte à votre contexte et votre niveau. Formation sur-mesure, intra-entreprise.</p>
+          <div style="display:flex;gap:0.75rem;flex-wrap:wrap;">
+            <a href="formations-management.html" class="btn btn-gold">Voir la formation management</a>
+            <a href="consulting.html" class="btn btn-outline-light">Consulting projet</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="footer-slot"></div>
+  <script src="scripts/main.js"></script>
+</body>
+</html>
