@@ -97,6 +97,92 @@ const FOOTER_HTML = `
 </footer>
 `;
 
+/* ---------- JSON-LD Structured Data ---------- */
+(function injectStructuredData() {
+  const BASE_URL = 'https://sbproconsult.vercel.app';
+  const route = document.body.dataset.route || '';
+
+  const localBusiness = {
+    '@context': 'https://schema.org',
+    '@type': 'ProfessionalService',
+    name: 'S&B Pro Consult',
+    description: 'Consultante, formatrice et coach — management de projet, stratégie, négociation, QVCT. Interventions en campus et entreprise sur Montpellier.',
+    url: BASE_URL,
+    telephone: '+33680587523',
+    email: 'sarah.pro.cousin@gmail.com',
+    founder: { '@type': 'Person', name: 'Sarah Cousin' },
+    address: {
+      '@type': 'PostalAddress',
+      streetAddress: 'Port Marianne',
+      addressLocality: 'Montpellier',
+      addressRegion: 'Hérault',
+      addressCountry: 'FR'
+    },
+    geo: { '@type': 'GeoCoordinates', latitude: 43.6047, longitude: 3.8902 },
+    areaServed: { '@type': 'City', name: 'Montpellier' },
+    sameAs: ['https://www.instagram.com/sbproconsult/'],
+    priceRange: '€€',
+    openingHours: 'Mo-Fr 09:00-18:00'
+  };
+
+  const pageSchemas = {
+    campus: {
+      '@context': 'https://schema.org',
+      '@type': 'EducationalOrganization',
+      name: 'S&B Pro Consult — Interventions Campus',
+      description: 'Intervenante qualifiée dans plus de 13 campus montpelliérains en bachelor, master et mastère.',
+      url: BASE_URL + '/campus.html'
+    },
+    formations: {
+      '@context': 'https://schema.org',
+      '@type': 'Course',
+      name: 'Formations entreprises sur-mesure',
+      description: 'Formations management, QVCT, communication, négociation et bureautique IA pour les entreprises.',
+      provider: { '@type': 'Organization', name: 'S&B Pro Consult' },
+      url: BASE_URL + '/formations.html'
+    },
+    consulting: {
+      '@context': 'https://schema.org',
+      '@type': 'Service',
+      name: 'Consulting en management de projet et conduite du changement',
+      description: 'Audit, diagnostic, mise en œuvre opérationnelle. Pré-audit d\'1h offert.',
+      provider: { '@type': 'Organization', name: 'S&B Pro Consult' },
+      areaServed: 'Montpellier',
+      url: BASE_URL + '/consulting.html'
+    },
+    coaching: {
+      '@context': 'https://schema.org',
+      '@type': 'Service',
+      name: 'Coaching professionnel — S&B Pro Consult',
+      description: 'Coaching individuel pour professionnels, entrepreneurs et particuliers. Séance découverte 30 min offerte.',
+      provider: { '@type': 'Organization', name: 'S&B Pro Consult' },
+      url: BASE_URL + '/coaching.html'
+    },
+    contact: {
+      '@context': 'https://schema.org',
+      '@type': 'ContactPage',
+      name: 'Contact — S&B Pro Consult',
+      url: BASE_URL + '/contact.html'
+    },
+    apropos: {
+      '@context': 'https://schema.org',
+      '@type': 'AboutPage',
+      name: 'À propos — Sarah Cousin',
+      url: BASE_URL + '/a-propos.html'
+    }
+  };
+
+  function injectLD(data) {
+    const s = document.createElement('script');
+    s.type = 'application/ld+json';
+    s.textContent = JSON.stringify(data);
+    document.head.appendChild(s);
+  }
+
+  injectLD(localBusiness);
+  if (pageSchemas[route]) injectLD(pageSchemas[route]);
+})();
+
 document.addEventListener('DOMContentLoaded', () => {
   // Inject header & footer
   const headerSlot = document.getElementById('header-slot');
