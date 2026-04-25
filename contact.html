@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact — Demandez votre pré-audit | S&B Pro Consult</title>
+  <meta name="description" content="Contactez Sarah Cousin pour un pré-audit offert. Téléphone, email ou formulaire — réponse sous 48h. Montpellier, Port Marianne." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT,WONK@0,9..144,300..600,0..100,0..1;1,9..144,300..600,0..100,0..1&family=Bricolage+Grotesque:opsz,wght@12..96,300..700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles/main.css" />
+</head>
+<body data-route="contact">
+  <div id="header-slot"></div>
+
+  <main>
+    <!-- HERO -->
+    <section class="page-head">
+      <div class="wrap">
+        <div class="crumb"><a href="index.html">Accueil</a><span>/</span><span>Contact</span></div>
+        <span class="tag-mono" style="color:var(--gold-bright);">— Parlons de votre projet</span>
+        <h1 style="margin-top:1.5rem;">Échangeons —<br/><em>réponse sous 48h</em>.</h1>
+        <p class="lead">Intervention en campus, formation entreprise, consulting ou coaching — choisissez le canal qui vous convient.</p>
+      </div>
+    </section>
+
+    <!-- BENTO Channels + Form -->
+    <section>
+      <div class="wrap">
+        <div class="bento reveal" style="grid-auto-rows:minmax(140px, auto);">
+
+          <!-- Phone -->
+          <a href="tel:0680587523" class="bento-card dark col-4">
+            <div>
+              <div class="bento-num">— Téléphone</div>
+              <h3 class="bento-title" style="font-size:1.5rem;">06 80 58 75 23</h3>
+            </div>
+            <p class="bento-desc">Lun-Ven · 9h-18h</p>
+          </a>
+
+          <!-- Email -->
+          <a href="mailto:sarah.pro.cousin@gmail.com" class="bento-card gold col-4">
+            <div>
+              <div class="bento-num">— Email</div>
+              <h3 class="bento-title" style="font-size:1.25rem;">sarah.pro.cousin<br/>@gmail.com</h3>
+            </div>
+            <p class="bento-desc">Réponse sous 48h ouvrées</p>
+          </a>
+
+          <!-- Adresse -->
+          <div class="bento-card cream col-4">
+            <div>
+              <div class="bento-num">— Adresse</div>
+              <h3 class="bento-title">Port Marianne,<br/><em>Montpellier</em>.</h3>
+            </div>
+            <p class="bento-desc">Espaces de travail dédiés sur RDV</p>
+          </div>
+
+          <!-- Pré-audit highlight -->
+          <div class="bento-card terracotta col-12" style="min-height:auto;padding:2.5rem 3rem;flex-direction:row;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:1.5rem;">
+            <div>
+              <div class="bento-num">— ✦ Pré-audit · 1h offerte</div>
+              <h3 class="bento-title" style="font-size:clamp(1.25rem, 1.8vw, 1.75rem);">Pour le consulting et les formations,<br/>j'offre un échange initial pour <em style="color:var(--milk);">cadrer votre besoin</em>.</h3>
+            </div>
+            <a href="#contactForm" class="btn btn-primary">Aller au formulaire ↓</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FORMULAIRE -->
+    <section class="bg-bone">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <h2>Le <em>formulaire</em>.</h2>
+          <div class="meta">
+            <span class="tag-mono">— Réponse sous 48h ouvrées</span>
+            <p class="lead">Décrivez votre contexte et vos enjeux — je reviens vers vous rapidement avec une proposition de créneau.</p>
+          </div>
+        </div>
+
+        <div class="form-wrap reveal" id="contactForm">
+          <div id="formSuccess" class="form-success">
+            ✓ Merci pour votre message — je vous reviens sous 48h.<br/>
+            <span style="font-size:0.85rem;opacity:0.8;">(Votre client mail s'ouvre pour finaliser l'envoi.)</span>
+          </div>
+
+          <form id="contactForm" novalidate>
+            <div class="form-row">
+              <div class="field">
+                <label for="nom">Nom &amp; prénom *</label>
+                <input type="text" id="nom" name="nom" required />
+              </div>
+              <div class="field">
+                <label for="organisme">Organisme / Société</label>
+                <input type="text" id="organisme" name="organisme" />
+              </div>
+            </div>
+            <div class="form-row">
+              <div class="field">
+                <label for="email">Email *</label>
+                <input type="email" id="email" name="email" required />
+              </div>
+              <div class="field">
+                <label for="tel">Téléphone</label>
+                <input type="tel" id="tel" name="tel" />
+              </div>
+            </div>
+            <div class="form-row">
+              <div class="field full">
+                <label for="typeBesoin">Type de besoin *</label>
+                <select id="typeBesoin" name="typeBesoin" required>
+                  <option value="">— Sélectionner —</option>
+                  <option>Intervention en campus / école</option>
+                  <option>Formation entreprise</option>
+                  <option>Consulting / Conduite du changement</option>
+                  <option>Coaching individuel</option>
+                  <option>Autre / je ne sais pas encore</option>
+                </select>
+              </div>
+            </div>
+            <div class="form-row">
+              <div class="field full">
+                <label for="message">Votre message *</label>
+                <textarea id="message" name="message" required placeholder="Décrivez votre contexte, vos enjeux, votre échéance souhaitée…"></textarea>
+              </div>
+            </div>
+            <label class="form-checkbox" style="margin-bottom:1.5rem;">
+              <input type="checkbox" required />
+              <span>J'accepte que mes informations soient utilisées pour traiter ma demande de contact (RGPD).</span>
+            </label>
+            <button type="submit" class="btn btn-primary" style="width:100%;justify-content:center;">Envoyer mon message</button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROCESSUS / FLOW -->
+    <section>
+      <div class="wrap">
+        <div class="section-head reveal">
+          <h2>Ce qui se passe<br/><em>ensuite</em>.</h2>
+          <div class="meta">
+            <span class="tag-mono">— Processus</span>
+            <p class="lead">De la prise de contact à la mission — quatre étapes, zéro surprise.</p>
+          </div>
+        </div>
+        <div class="flow reveal">
+          <div class="flow-step"><div class="flow-num">i</div><h3>Réception</h3><p>J'examine votre demande sous 48h ouvrées.</p></div>
+          <div class="flow-step"><div class="flow-num">ii</div><h3>Échange</h3><p>Appel ou visio pour cerner ensemble votre besoin.</p></div>
+          <div class="flow-step"><div class="flow-num">iii</div><h3>Proposition</h3><p>Proposition structurée &amp; devis adapté.</p></div>
+          <div class="flow-step"><div class="flow-num">iv</div><h3>Démarrage</h3><p>Lancement de la mission selon le calendrier convenu.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Réseaux -->
+    <section class="bg-cream section-tight">
+      <div class="wrap-narrow reveal" style="text-align:center;">
+        <span class="tag-mono">— Réseaux sociaux</span>
+        <p class="big-quote" style="margin-top:1.5rem;">Suivez-moi sur <em>@sbproconsult</em>.</p>
+        <div style="display:flex;gap:0.75rem;justify-content:center;margin-top:2rem;flex-wrap:wrap;">
+          <a href="https://www.instagram.com/sbproconsult/" target="_blank" rel="noopener" class="btn btn-outline">Instagram</a>
+          <a href="https://www.instagram.com/sbproconsult/" target="_blank" rel="noopener" class="btn btn-outline">TikTok</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="footer-slot"></div>
+  <script src="scripts/main.js"></script>
+</body>
+</html>
